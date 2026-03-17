@@ -1,0 +1,9 @@
+; Engine configuration file.
+; This minimal project file is packed into the mod PCK.
+
+config_version=5
+
+[application]
+
+config/name="MainMenuModManager"
+config/features=PackedStringArray("4.5")

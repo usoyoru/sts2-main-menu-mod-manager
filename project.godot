@@ -1,0 +1,9 @@
+; Engine configuration file.
+; Used only for the local packaging tool project.
+
+config_version=5
+
+[application]
+
+config/name="MainMenuModManager Tools"
+config/features=PackedStringArray("4.5")

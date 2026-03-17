@@ -1,0 +1,11 @@
+.DS_Store
+.tools/
+.godot/
+dist/
+output/
+src/bin/
+src/obj/
+tmp/
+vendor/
+*.log
+.vscode/

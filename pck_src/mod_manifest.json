@@ -1,0 +1,7 @@
+{
+  "pck_name": "MainMenuModManager",
+  "name": "Main Menu Mod Manager",
+  "author": "mima1234",
+  "description": "Adds a Mod Manager entry to the main menu, opens the game-native mod management screen, adds Save & Restart for mod toggles, lets players switch between Vanilla and themed skins, and protects the manager from being disabled accidentally.",
+  "version": "0.4.2"
+}

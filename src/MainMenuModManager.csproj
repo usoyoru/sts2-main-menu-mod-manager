@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>MainMenuModManager</AssemblyName>
+    <RootNamespace>MainMenuModManager</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Sts2ManagedDir Condition="'$(Sts2ManagedDir)' == ''">$(HOME)/Library/Application Support/Steam/steamapps/common/Slay the Spire 2/SlayTheSpire2.app/Contents/Resources/data_sts2_macos_arm64</Sts2ManagedDir>
+  </PropertyGroup>
+
+  <Target Name="ValidateGameReferences" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(Sts2ManagedDir)/sts2.dll')" Text="Could not find sts2.dll. Set Sts2ManagedDir to the game's managed DLL folder." />
+    <Error Condition="!Exists('$(Sts2ManagedDir)/GodotSharp.dll')" Text="Could not find GodotSharp.dll. Set Sts2ManagedDir to the game's managed DLL folder." />
+  </Target>
+
+  <ItemGroup>
+    <Reference Include="GodotSharp">
+      <HintPath>$(Sts2ManagedDir)/GodotSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="sts2">
+      <HintPath>$(Sts2ManagedDir)/sts2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
