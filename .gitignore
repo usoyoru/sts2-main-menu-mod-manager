@@ -7,5 +7,6 @@ src/bin/
 src/obj/
 tmp/
 vendor/
+docs/assets/mod-manager-fullscreen.png
 *.log
 .vscode/
