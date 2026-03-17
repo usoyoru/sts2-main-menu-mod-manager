@@ -4,13 +4,15 @@ An unofficial Slay the Spire 2 mod that adds a `Mod管理 / Mod Manager` entry t
 
 This repository is for the source code only. It is not affiliated with Mega Crit, and it does not redistribute proprietary game files.
 
-## Showcase
+## In-Game Screenshot
 
-![Main Menu Mod Manager showcase](docs/assets/showcase.png)
-
-## Screenshot
+The mod keeps the game's native modding UI and adds small quality-of-life controls on top of it.
 
 ![Main Menu Mod Manager in-game screenshot](docs/assets/mod-manager-screenshot.png)
+
+## Cover Art
+
+![Main Menu Mod Manager showcase](docs/assets/showcase.png)
 
 ## Features
 
